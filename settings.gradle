@@ -1,1 +1,3 @@
-rootProject.name = 'Farmora'
+rootProject.name = "Farmora"
+
+include("security")
